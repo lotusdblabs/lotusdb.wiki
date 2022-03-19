@@ -1,4 +1,4 @@
 '''Contents'''
 * [[LotusDB Wiki | LotusDB Wiki]]
 * [[LotusDB Overview | LotusDB Overview]]
-* [[Baisc Operations | Baisc Operations]]
+* [[Basic Operations | Basic Operations]]
